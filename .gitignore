@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# ML/Experiment tracking
+mlruns/
+mlartifacts/
+.zen/
+
+# Azure
+.azure/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data (keep archive.zip and extracted data)
+# extracted_data/*.csv is tracked but large data can be ignored
